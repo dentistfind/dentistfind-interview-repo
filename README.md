@@ -1,2 +1,46 @@
-# dentistfind-interview-repo
-dentistfind interview repository
+backend/
+    Gemfile
+    Gemfile.lock        (can be generated after bundle install)
+    Rakefile
+    config/
+      database.yml.example
+      puma.rb
+      routes.rb
+      environment.rb
+      application.rb
+      environments/
+        development.rb
+        test.rb
+    app/
+      models/
+        patient.rb
+      controllers/
+        application_controller.rb
+        api/
+          v1/
+            patients_controller.rb
+      serializers/
+        patient_serializer.rb
+    db/
+      migrate/
+        20250101000000_create_patients.rb
+      schema.rb          (generated after migration)
+      seeds.rb
+    spec/
+      rails_helper.rb
+      spec_helper.rb
+      factories/
+        patients.rb
+      requests/
+        patients_spec.rb
+  frontend/
+    package.json
+    vite.config.js
+    index.html
+    src/
+      main.jsx
+      App.jsx
+      api/
+        client.js
+      components/
+        PatientsTable.jsx
